@@ -1,0 +1,30 @@
+/* サイドバーのShortsリンク */
+ytd-guide-entry-renderer:has(a[title="Shorts"]),
+ytd-mini-guide-entry-renderer:has(a[title="Shorts"]),
+
+/* ホームのShortsシェルフ */
+ytd-reel-shelf-renderer,
+ytd-rich-shelf-renderer[is-shorts],
+ytd-rich-section-renderer:has(a[href^="/shorts"]),
+
+/* 検索結果のShorts */
+ytd-video-renderer:has([overlay-style="SHORTS"]),
+ytd-secondary-search-container-renderer:has(a[href^="/shorts"]),
+grid-shelf-view-model:has(a[href^="/shorts"]),
+
+/* 個別Shorts要素 */
+ytd-rich-grid-slim-media,
+ytd-reel-item-renderer,
+ytd-grid-video-renderer:has([overlay-style="SHORTS"]),
+ytd-rich-item-renderer:has([overlay-style="SHORTS"]),
+
+/* チャンネルページのShortsタブ */
+[tab-title="Shorts"] {
+  display: none !important;
+}
+
+/* レイアウト崩れ防止 */
+ytd-rich-grid-row,
+#contents.ytd-rich-grid-row {
+  display: contents !important;
+}

@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Shorts 非表示",
+  "version": "1.0",
+  "description": "YouTubeからShortsに関連するUI要素を非表示にします",
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "css": ["styles.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
