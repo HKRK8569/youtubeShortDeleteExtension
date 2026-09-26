@@ -7,6 +7,11 @@ ytd-reel-shelf-renderer,
 ytd-rich-shelf-renderer[is-shorts],
 ytd-rich-section-renderer:has(a[href^="/shorts"]),
 
+/* ホームのゲームルーム(Playables)シェルフ */
+ytd-rich-section-renderer:has(a[href^="/playables"]),
+ytd-rich-shelf-renderer:has(a[href^="/playables"]),
+ytd-rich-shelf-renderer:has(ytd-mini-game-card-view-model),
+
 /* 検索結果のShorts */
 ytd-video-renderer:has([overlay-style="SHORTS"]),
 ytd-secondary-search-container-renderer:has(a[href^="/shorts"]),
